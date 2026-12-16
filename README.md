@@ -4,6 +4,8 @@
 
 Poradnik do krótkich rolek z polskim dialogiem. Źródła sprawdzone 16 grudnia 2026 r. Przykład i proponowane testy to wskazówki dla Motomanii. Przykładowego promptu nie sprawdzono w generatorze.
 
+[Analiza 113 Shortsów i 28 rolek oraz plan testów Motomanii](research/README.md)
+
 ## Jak wybrać tryb
 
 | Co masz lub chcesz zrobić | Funkcja w Flow | Co wpisać |
