@@ -6,6 +6,8 @@ Poradnik do krótkich rolek z polskim dialogiem. Źródła sprawdzone 16 grudnia
 
 [**Wszystkie pomysły na rolki Motomanii**](pomysly/README.md) · [Analiza 113 Shortsów i 28 rolek oraz plan testów Motomanii](research/README.md)
 
+**Znak rozpoznawczy [Mietka](pomysly/warsztat.md#pan-mietek)** · Za prawym uchem zawsze nosi mały klucz płaski 10 mm. Przy wyborze zdjęcia do Flow sprawdź, czy widać na nim ten szczegół.
+
 ## Jak wybrać tryb
 
 | Co masz lub chcesz zrobić | Funkcja w Flow | Co wpisać |

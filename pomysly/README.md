@@ -12,6 +12,8 @@
 
 Pogrubione tytuły to wybór do pierwszych prób. „Cztery na zapas” ma też [wersję gwarową](warsztat.md#m04-cztery-na-zapas). W [ośmiosekundowej scence ze szlauchem](warsztat.md#m02-mietek-przy-bagażniku) mówi sam Mietek.
 
+**[Ocieplony Golf bez dialogu · jeden prompt do Flow](golf-roleta.md)** · Mietek zamyka auto pilotem. Na szybie kierowcy opuszcza się domowa roleta.
+
 ## Całe archiwum
 
 | Materiał | Co zawiera |

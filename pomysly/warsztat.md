@@ -168,7 +168,13 @@ Kwiatek na parapecie ma wyglądać jak ozdoba. Klient pokazuje, gdzie teraz świ
 
 Prowadzi warsztat na wsi. Latem przyjmuje zimówki na nocleg, jesienią ociepla Golfy. Teraz pierwszy raz w życiu położył gres w kombi.
 
-Mietek, 57 lat. Mechanik z małej wsi w centralnej Polsce. Krępy, siwiejący, z gęstym opadającym wąsem i czerwonym ołówkiem za prawym uchem. Bordowa flanela w kratę, sprane granatowe ogrodniczki. Przed odpowiedzią wyciera dłonie w szmatę i unosi jedną brew. Z każdego zlecenia jest szczerze dumny.
+**Stała zasada wyglądu** · Mietek zawsze nosi za prawym uchem **mały klucz płaski 10 mm**. Klucz pozostaje na miejscu przez całe ujęcie.
+
+Mietek, 57 lat. Mechanik z małej wsi w centralnej Polsce. Krępy, siwiejący, z gęstym opadającym wąsem. Bordowa flanela w kratę, sprane granatowe ogrodniczki. Przed odpowiedzią wyciera dłonie w szmatę i unosi jedną brew. Z każdego zlecenia jest szczerze dumny.
+
+W angielskim prompcie do Flow, jak w [odcinku z ocieplonym Golfem](golf-roleta.md), użyj tej frazy.
+
+> A small 10 mm open-end wrench is tucked behind Mietek’s right ear. It stays in place throughout the shot.
 
 Polski mężczyzna po pięćdziesiątce. Ciepły, niski, lekko zachrypnięty głos. Mówi po polsku z lekką wiejską gwarą z centralnej Polski. Gada do jednego klienta, spokojnie, trochę pod wąsem. Wyraźne słowa, krótkie zdania. Przed ostatnią kwestią pół sekundy ciszy. Puenta ciszej, całkiem serio, bez śmiechu.
 
