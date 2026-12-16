@@ -1,0 +1,405 @@
+﻿Kod,Temat,Styl,Napis na ekranie,Pierwszy kadr,Tekst,Gest lub dźwięk,Miejsce w I rundzie,Punkty AI w I rundzie (maks. 54),Pierwsze miejsca (maks. 6)
+P001,Ocieplenie Golfa,B,Golf do odbioru,"Na podwórku stary Golf bokiem. Biały styropian od koła do koła, zero drzwi. Pod obiema szybami parapety, na tylnym czerwona pelargonia.","— Panie, co żeś pan z tym Golfem zrobił?!
+— No jak? Miał być pod wynajem.
+— Ja mam wypożyczalnię samochodów!
+— O kurwa. A ja już od dwóch studentek kaucję wziąłem.",Na słowie „kaucję” ktoś od środka zaciąga firankę za pelargonią.,23,40,0
+P002,Ocieplenie Golfa,B,Golf po ociepleniu,"Na podwórku Golf w styropianie, ani śladu drzwi. Pod obiema bocznymi szybami białe parapety, na tylnym czerwona pelargonia.","– Panie, trzeci dzień do Golfa wsiąść nie mogę, pan mi drzwi zakleił!
+– A o co pan prosił?
+– Żeby mniej palił.
+– No i ile pan przez te trzy dni spalił?
+– Sześć paczek, kurwa. Pod tym oknem.",Na „sześć paczek” klient stawia na przednim parapecie słoik pełen kiepów.,10,44,2
+P003,Ocieplenie Golfa,B,Golf po remoncie,"Na podwórku stary Golf bokiem. Biały styropian od progu po dach, ani śladu drzwi. Pod dwiema szybami parapety, na tylnym czerwona pelargonia.","– Panie Mietku, ja chciałem tylko trzy tysiące za golfa. Po coś go pan ocieplał?
+– Dwóch studentów mam. Dają po półtora.
+– No to przecież na jedno wychodzi.
+– Miesięcznie.",Na „miesięcznie” fachowiec kładzie na parapecie dwa komplety kluczy.,40,34,1
+P004,Ocieplenie Golfa,B,Golf po ociepleniu,"Na podwórku Golf obłożony styropianem po dach. Ani śladu drzwi. Pod obiema bocznymi szybami parapety, na tylnym czerwona pelargonia.","– Panie, po tym ociepleniu coś mi w golfie z tyłu puka.
+– Na dziurach?
+– Nie, na postoju.
+– O kurwa.
+– Co?
+– Ja tam młodego wsadziłem, żeby mi parapet przytrzymał.","Po „na postoju” trzy głuche stuknięcia od środka, aż doniczka podskakuje.",28,37,0
+P005,Ocieplenie Golfa,C,Ocieplenie Golfa,"Na podwórku stary Golf cały w styropianie, ani śladu drzwi. Pod obiema bocznymi szybami blaszane parapety, na tylnym czerwona pelargonia.","– Panie, ten kwiatek to od was?
+– Nie, to tej baby.
+– Jakiej baby?
+– A bo ja wiem? Założyłem jeden parapet, poszedłem po drugi. Wracam, a już mi się jakaś baba z Golfa drze, że tu się nie parkuje!",Zza pelargonii wysuwa się ręka w kwiecistym szlafroku i grozi palcem.,88,9,0
+P006,Ocieplenie Golfa,B,Golf po ociepleniu,"Na podwórku stary Golf. Styropian zakrywa drzwi, pod dwiema szybami parapety, na tylnym czerwona pelargonia. Za wycieraczką kartka w kratkę.","— Trzy tysiące za ocieplenie? Panie, ja tego Golfa za dwa nie mogę sprzedać!
+— To przeczytaj pan, co już za wycieraczką.
+— Młode małżeństwo kupi mieszkanie w tej okolicy za gotówkę.","Klient odwraca kartkę do kamery, pokazując odręczne pismo i dwa krzywe serduszka.",73,16,0
+P007,Ocieplenie Golfa,B,Golf za 900 zł,"Na podwórku Golf oklejony styropianem, ani śladu drzwi. Pod obiema bocznymi szybami parapety, na tylnym czerwona pelargonia, za nią firanka.","– To ten Golf za dziewięćset?
+– Ten.
+– A mogę sobie z tyłu zajrzeć?
+– Cicho, cicho, tam chłopak po nocce śpi. Za dziewięćset jest tylko pokój od kierowcy.",Na słowie „pokój” czyjaś ręka za pelargonią gwałtownie zaciąga firankę.,24,39,1
+P008,Hotel dla opon,B,Hotel dla opon,W garażu obok starej Astry cztery koła leżą rządkiem w małżeńskim łóżku. Spod pierzyny w róże wystają cztery srebrne felgi.,"— Panie, trzy stówy za całą zimę?
+— No, za cztery sztuki do kwietnia.
+— A w nocy pan też tu grzeje?
+— No grzeję.
+— Halina! Koła do piwnicy. Nas też jest czworo.",Na „czworo” klient rzuca na pierzynę wielką torbę w kratę.,60,23,0
+P009,Hotel dla opon,B,Hotel dla opon,W garażu obok starego opla stoi rozłożona wersalka. Spod pierzyny w wielkie róże wystają rzędem trzy srebrne felgi.,"— Kazał pan dzwonić, jakby ta lewa przednia dalej schodziła.
+— I co, schodzi?
+— Co noc.
+— A wentyl pan sprawdzał?
+— Z łóżka mi schodzi. Pod bramą siedzi i czeka na pana.",Na „pod bramą” kamera skręca na samotne czwarte koło z kapciem wciśniętym w felgę.,85,11,0
+P010,Hotel dla opon,B,Hotel dla opon,W garażu przy starym Golfie cztery koła pod kwiecistą pierzyną. Na skraju łóżka siedzi brzuchaty chłop w pasiastej piżamie.,"— Pięć dych od sztuki za całą zimę?
+— No. Ale czemu pan w piżamie? Przecież to jest hotel dla opon.
+— To za tę pan weź stówę. Ta chrapie.",Na „tę” klient oburącz unosi brzuch jak arbuz.,95,3,0
+P011,Hotel dla opon,B,Hotel dla opon,W garażu obok starej Astry cztery koła pod kwiecistą pierzyną. Obok w dziecięcym wózku dojazdówka pod identyczną kołderką.,"– Za tę małą też mi pan policzył?
+– No.
+– A co tam u pana na recepcji pisze? Do dwunastu lat gratis.
+– Panie Mirku, sprawdziłem rocznik. Ta dojazdówka już może wódkę kupować.",Mechanik stuka palcem w datę produkcji na boku dojazdówki.,46,32,0
+P012,Hotel dla opon,B,Hotel dla opon,W garażu przy starej Astrze cztery koła pod pierzyną w róże. Klient kołysze na rękach wąską dojazdówkę w dziecięcym kocyku.,"– A za tę małą dojazdówkę też pan liczy? Przecież u pana dzieci do sześciu lat śpią z rodzicami gratis.
+– Panie, ja jej sprawdziłem rocznik. To jest ich matka.",Na słowie „matka” klient przestaje kołysać dojazdówkę.,25,38,1
+P013,Hotel dla opon,B,Hotel dla opon,"W garażu obok starej astry cztery koła siedzą rządkiem na wersalce, przykryte po piasty pierzyną w wielkie czerwone róże.","— To ile za ten hotel?
+— Dwie stówki za komplet, do kwietnia.
+— A dostawka?
+— Pięć dych. A co, zapas pan chce zostawić?
+— Nie, młody mi się tu na studia dostał.",Na „studia” do garażu wchodzi chłopak z wielką torbą w kratę.,19,41,1
+P014,Czujniki parkowania,B,Czujniki parkowania,Pod garażem stoi stara Astra. Z tylnego zderzaka sterczą w równych odstępach cztery żółte gumowe kurczaki z rozdziawionymi dziobami.,"— Panie, da się te czujniki na noc wyłączyć?
+— A co, dzieciaki panu piszczą?
+— Dzieciaki to pół biedy. Wczoraj o trzeciej nad ranem czterech chłopów z wesela grało mi na zderzaku „Sto lat”.",Na dwóch różnie piszczących kurczakach dłonie wygrywają pierwsze cztery nuty „Sto lat”.,26,38,1
+P015,Czujniki parkowania,A,Czujniki parkowania,Tył starej Astry pod blokiem. Ze zderzaka sterczą cztery żółte gumowe kurczaki. Właściciel w kapciach ściska jednego za brzuch.,"– A po co pan te czujniki ręką dusi?
+– Patrz pan, parter, okno na lewo. Firanka drgnęła?
+– No.
+– Dobra. Monitoring włączony.",Na pisk kurczaka zza firanki tuż nad dachem Astry wychyla się sąsiadka.,32,36,2
+P016,Czujniki parkowania,C,Reklamacja czujnika cofania,"Na podwórku ze zderzaka starej Astry sterczą cztery żółte gumowe kurczaki. Trzy pękate, skrajny prawy płaski jak naleśnik.","— Panie, trzy czujniki jak nowe, a ten od chodnika to ja panu w tym miesiącu trzeci raz wymieniam. Gdzie pan parkuje?
+— Pod przedszkolem.
+— No i co?
+— I wytłumacz pan czterolatkowi, że już kolega nacisnął.",Z dołu kadru wchodzi mała ręka i ściska następnego kurczaka. Pisk.,38,35,0
+P017,Czujniki parkowania,C,Reklamacja czujników cofania,Pod oknami starego czworaka stoi Astra. Na tylnym zderzaku cztery żółte gumowe kurczaki z numerkami od 1 do 4.,"– Panie, trzy czujniki jak nowe, a ten już drugi raz w tym miesiącu zachrypł. Pan w co tak cofa?
+– To kurier.
+– Co kurier?
+– No, domofon nam się w klatce zjebał. A ja mieszkam pod trójką.",Na „trójką” klient kciukiem wciska brzuch trzeciego kurczaka jak dzwonek. Ledwo chrypi.,31,36,2
+P018,Czujniki parkowania,B,Czujniki do poprawki,"Na podwórku stoi stara Corsa. Ze zderzaka sterczą cztery żółte gumowe kurczaki w równym rzędzie, na wysokości nosa jamnika.","— Zrób pan, żeby piszczały tylko na wstecznym.
+— A co, na postoju też piszczą?
+— Panie, o piątej sąsiad wypuszcza jamnika. On się wyszczy pod kołem i do siódmej gra na oplu.",Na „gra na oplu” jamnik trąca nosem skrajnego kurczaka. Pisk.,34,36,1
+P019,Wnętrze premium,C,Dwie godziny w aucie,"Przez otwarte drzwi starej astry widać firanki, kryształy na szydełkowej serwecie i dorosłego chłopa w kapciach. Obok babcia w fartuchu.","— Panie, tu się żadne drzwi nie zacięły.
+— A mówiłem, że się zacięły? Mówiłem, że od dwóch godzin nie mogę wysiąść. Patrz pan. Babciu, to ja już lecę!
+— Gdzie ty lecisz?! Ja dopiero ziemniaki wstawiłam!",Babcia za pasek od spodni sadza go z powrotem w fotelu.,93,5,0
+P020,Wnętrze premium,A,Przebieg po babci,"Przez otwarte drzwi poloneza widać bordowe fotele z serwetkami, koronkowe firanki i kryształową bombonierę na desce. Pod nogami perski dywanik.","— Trzydzieści lat i sześćset kilometrów? Co, babcia tylko do kościoła jeździła?
+— Do kościoła miała drugiego poloneza. Ten był gościnny.",Na „gościnny” wnuczek poprawia przekrzywioną serwetkę na zagłówku kierowcy.,20,41,1
+P021,Wnętrze premium,C,Podejrzany przebieg,"Otwarte drzwi dużego fiata pod gankiem. W oknach firanki z chwostami, na desce kryształy, na fotelach szydełkowe serwety.","– Panie, tu na liczniku jest osiemset kilometrów. Przecież pan mówił, że babcia czterdzieści lat dzień w dzień fiatem do roboty jeździła!
+– No, ale małym. Do dużego to nam nawet wejść nie było wolno. Duży był dla gości.",Wnuk delikatnie zdejmuje rękę mechanika z serwety na fotelu.,77,15,0
+P022,Wnętrze premium,B,Tryb parkingowy,"Na podwórku stary polonez z rysą przez drzwi. W środku koronkowe firanki, kryształowa bomboniera na serwetce, perski dywan na tylnej kanapie.","— Ta kamera, co mi pan wczoraj założył, to na postoju też nagrywa?
+— A co?
+— Ktoś mi w nocy drzwi przerysował. Da się odczytać blachy?
+— Panie, ona już z jego matką gadała.",Na słowie „matką” babcia z telefonem przy uchu odchyla firankę.,80,15,0
+P023,Wnętrze premium,C,Coś mi dzwoni,"Przez otwarte drzwi starej astry widać firanki z falbaną, bordowy plusz i rząd kryształowych kieliszków na koronkowej serwecie na desce.","– Panie, to nie te kryształy. Ja tu każdy kieliszek z osobna filcem podkleiłem. Wyjeżdżam od pańskiej babci na próbę i znowu dzwoni.
+– A daleko pan ujechał?
+– Do bramy.
+– A, to odbierz pan. Powiedz, że szczęśliwie dojechałem.",Na „odbierz” mechanik wysuwa spod serwety wibrujący telefon z napisem „Babcia”.,96,3,0
+P024,Zima i pogoda,B,Po alercie RCB,"Przed stodołą czerwony Matiz zawinięty po koła w folię z wielkimi, oklapłymi bąblami. Z otworu przy lusterku wystaje głowa Staszka.","– Panie Staszku, folia bąbelkowa na grad, no, nawet niegłupie. Tylko po cholerę pan te bąbelki powyciskał?
+– A siedź pan cztery godziny i czekaj na ten grad.",Na „grad” Staszek bezwiednie strzela ostatnim bąbelkiem na lusterku.,47,32,0
+P025,Zima i pogoda,A,Ostrzeżenie przed gradem,"Na podwórku przed pustym, otwartym garażem stoi zielony Lanos. Z dachu po maskę spływa wielki czerwony perski dywan z frędzlami.","— Panie Mietku, ja panu dzwonię, że grad idzie, a pan lanosa z garażu wyciągasz?
+— A w garażu kto mi dywan wytrzepie?",Na „wytrzepie” ktoś spoza kadru sypie na dywan garść drobnego lodu.,54,27,0
+P026,Zima i pogoda,A,Astra po gradobiciu,"Pod stodołą stara czerwona Astra. Od maski po dach szczelnie wyłożona wytłaczankami na jajka, dołkami do góry.","— No i jak, panie Stasiu, z tym gradem?
+— Wielkości kurzych jaj, tak jak mówili. Tylko ani jeden skurwiel w dołek nie trafił.",Stasiu pokazuje palcem zgnieciony czubek między czterema pustymi dołkami.,69,16,0
+P027,Zima i pogoda,B,Astra gradodporna,Czerwona Astra owinięta aż po koła przezroczystą folią z bąblami wielkości śliwek. Od chodnika wszystkie bąble płaskie oprócz jednego.,"— Trzy stówy za folię bąbelkową i od chodnika grad panu dach wytłukł?
+— Panie, grad był o trzeciej. O drugiej dzieciaki z podstawówki miały tu za trzy stówy zabawy.",Mechanik rozgniata kciukiem ostatni bąbel przy lusterku. Głośne pyk.,91,6,0
+P028,Zima i pogoda,A,Astra na zimę,Na lusterkach oszronionej Astry dwie olbrzymie pasiaste rękawiczki z jednym palcem. Łączy je gruby czerwony sznurek zwisający na przedniej szybie.,"– A po co żeś pan je związał sznurkiem jak w przedszkolu?
+– Bo mi już dwa razy zajebali.
+– Rękawiczki?
+– Lusterka.",Na „lusterka” klient napina sznurek jednym palcem.,74,16,0
+P029,Budowa i auto,B,Odbiór garażu,Stary polonez między ścianami z pustaków. Nad samą maską wisi wielki kryształowy żyrandol. Obok murarz w upapranych ogrodniczkach.,"– Panie, po jaką cholerę żeście mi w garażu żyrandol powiesili?
+– A kiedy pan ostatnio z żoną gadał?
+– No, w niedzielę.
+– No to od poniedziałku tu jest jadalnia.",Murarz jednym ruchem rozkłada na masce biały obrus.,99,1,0
+P030,Budowa i auto,A,Brama na wymiar,Z czerwonego muru na podwórku wystaje przód starego passata. Murarz obmurował atrapami cegieł nawet lusterka. Obok zostawił pół bramy.,"— Panie, to miała być brama na dwa samochody!
+— No to dzwoń pan do żony, gdzie ona jest z tym drugim, bo mi zaprawa wiąże.",Murarz stuka kielnią w zegarek na ręce.,43,33,0
+P031,Budowa i auto,B,Odbiór roboty,Na podwórko ze świeżo zamurowanej bramy wystaje trzy czwarte czerwonego poloneza. Atrapy pustaków obrysowują dach i boki co do centymetra.,"– Panie, ja panu dałem trzy tysiące za wjazd na podwórko!
+– A co, nie wjechał pan?
+– No wjechałem! Ale jak ja mam teraz wyjechać?
+– A za wyjazd też będzie BLIK?",Majster zza kamery podsuwa klientowi terminal płatniczy na kielni.,57,25,0
+P032,Budowa i auto,A,Pierwsza taka robota,Stary passat przed domem w stanie surowym. Z maski wyrasta metrowy komin z czerwonej cegły (lekka atrapa). W kadrze kielnia murarza.,"– Panie, dwadzieścia lat muruję, pierwszy raz komin na passacie.
+– Diagnosta powiedział, że jak on tak kopci, to przegląd mi już tylko kominiarz podbije.",Na „kominiarz” kierowca wysuwa przez okno otwarty dowód rejestracyjny.,59,24,0
+P033,Budowa i auto,C,Ekipa od pasów,"Na podwórku przed garażami białe pasy zebry idą po kostce i dalej po masce, dachu i bagażniku starej astry.","– Coście mi, kurwa, z autem zrobili?!
+– A kartkę na bramie pan czytał?
+– No czytałem! W piątek malowanie pasów. Prosimy zabrać samochody.
+– No to czemu pan nie zabrał?
+– Bo dzisiaj jest środa!
+– No i weź tu, człowieku, zrób coś przed terminem.",Na ostatnich słowach majster małym wałkiem domalowuje kawałek pasa na lusterku.,8,47,2
+P034,Ogłoszenie,B,Cena do negocjacji,"Żółte seicento z niebieskimi drzwiami. Sprzedawca siedzi na zderzaku, zasłania tablicę. Cała brama stodoły oblepiona plakatami ze zdjęciem identycznego auta.","— Osiem koła za takiego grata?
+— Panie, to jest poszukiwany model.
+— Widzę. „Skradziono. Dziesięć tysięcy nagrody”.
+— No, czyli dwa koła pan zarabiasz.
+— Jak pan dupę z tablicy zdejmie, to dziesięć.","Sprzedawca odruchowo przesuwa tyłek w bok, odsłaniając numery.",78,15,0
+P035,Ogłoszenie,B,Oględziny u handlarza,Na podwórku stara czerwona Astra owinięta od dachu po koła przezroczystym stretchem jak paleta cegieł. Kupujący skubie koniec folii.,"— Po cholerę pan tego opla tak stretchem owinął?
+— A co ja w ogłoszeniu napisałem?
+— Że sprzedaje pan tylko w całości.
+— No.
+— A jak odwinę?
+— To już pan będziesz sprzedawał na części.",Na słowo „części” spod folii przy drzwiach wypada na beton luźna klamka.,9,45,1
+P036,Ogłoszenie,B,Tylko w całości,"Pod stodołą pół passata czerwone, pół srebrne. Jaskrawopomarańczowy pas transportowy spina obie połówki przez dach, od zderzaka do zderzaka.","— Pisał pan, że sprzedaje tylko w całości.
+— No.
+— To niech pan odepnie ten pas, zajrzę pod maskę.
+— Jak odepnę, to muszę oddzwonić do tego, co chciał sam przód.",Sprzedawca wyciąga z kieszeni telefon.,15,41,2
+P037,Ogłoszenie,B,Cały w oryginale,Na wyłysiałej masce czerwonego poloneza rząd słoików z wielkimi płatami czerwonej farby. Na największym krzywo napisane „LEWE DRZWI”.,"— W ogłoszeniu pan napisał, że sto procent fabrycznego lakieru.
+— No i jest.
+— A z dachu gdzie?
+— Kryśka! Dach w które żeśmy kładli?
+— W litrowe! W tych po musztardzie masz lusterka!",Na „lusterka” sprzedawca brzęka o siebie dwoma małymi słoiczkami.,55,26,0
+P038,Ogłoszenie,C,Pełna historia serwisowa,"Spod otwartej maski starego Passata ciągnie się przez podwórko pięciometrowa faktura. U góry wielki napis „AUTOSERWIS”, niżej rzędy kwot.","– Pełna historia serwisowa, tak jak w ogłoszeniu.
+– Jezus Maria, pan te wszystkie faktury od nowości zbierał?
+– Panie, to jest jedna faktura. Z zeszłego tygodnia.
+– A co tam tak stuka z przodu?
+– No właśnie tego szukali.",Po słowach „z zeszłego tygodnia” spod maski dobiegają trzy głuche stuknięcia.,36,35,1
+P039,Bogata wersja,B,Astra na wypasie,"Na podwórku w starej Astrze pilot w czapce, awiatorach i białej koszuli ze złotymi pagonami kręci korbką szyby. Klient trzyma rachunek.","– Panie, za domykanie szyb z pilota miało być czterdzieści złotych.
+– No i jest.
+– To za co tu mam sześć dych dopłaty?
+– A kto se, kurwa, wybrał miejsce przy oknie?",Pilot przez szparę w szybie podsuwa klientowi terminal płatniczy.,22,40,0
+P040,Bogata wersja,B,Fotel z masażem,"Przez otwarte drzwi starego Passata widać trzech chłopów w białych szlafrokach, ściśniętych na tylnej kanapie. Każdy z ręcznikiem na karku.","– Pan chciał fotel z masażem?
+– No.
+– I żeby pana to ani grosza nie kosztowało?
+– No.
+– To załatwiłem na NFZ.
+– A który z nich masuje?
+– Panie, oni są przed panem.",Chłop ze środka pokazuje do kamery numerek z kolejki.,53,28,0
+P041,Bogata wersja,B,Pakiet bezkluczykowy,"Pod stodołą czerwone cinquecento. Pół szyby kierowcy zajmuje srebrny domofon z bloku, dwadzieścia guzików, przy jedynce nazwisko na plastrze.","– Pan chciał otwieranie na głos? To dzwoń pan pod jedynkę.
+– Kto tam?
+– No ja, otwórz.
+– Ooo, ja już po głosie słyszę, że ty dzisiaj nigdzie nie jedziesz.",Na „nie jedziesz” palec klienta powoli zsuwa się z przycisku.,65,17,0
+P042,Bogata wersja,B,Passat w wersji premium,Na drzwiach starego Passata nad klamką wisi wielki blokowy domofon z dwoma rzędami pożółkłych wizytówek. Klient już celuje palcem w przyciski.,"– Panie, ja chciałem otwieranie bez kluczyka.
+– No to ma pan. Dzwoń pan.
+– A pod który numer?
+– Obojętnie. Hasło jak do każdego bloku w Polsce.
+– Kto tam?
+– Kurier!",Na „Kurier!” rozlega się przeciągłe brzęczenie zamka jak w drzwiach do klatki.,33,36,1
+P043,Bogata wersja,B,Pakiet komfort,Na tylnej kanapie starej Astry siedzi łysy byk w białym szlafroku i ugniata kierowcy barki. Kierowca ma na oczach plastry ogórka.,"– No i jak, panie Mirku? Chciał pan się poczuć jak w nowym mercedesie.
+– Masaż zajebisty. Tylko co on mi tak do ucha mamrocze?
+– Jeszcze pięćdziesiąt dziewięć rat.",Masażysta pochyla się do ucha Mirka i głośnym szeptem wypowiada ostatnią kwestię.,37,35,0
+P044,Auto rodzinne,C,Tył dobija,Na podwórku otwarta Astra kombi. W bagażniku od progu po dach ściana słoików w kartonowych przegródkach. Ojciec upycha dziecięcy plecaczek.,"— Kiedy panu ten tył dobija?
+— Jak z dzieciakami od matki wracamy.
+— A do matki?
+— Do matki nie.
+— Wracacie tą samą drogą?
+— Tą samą.
+— I ludzi tyle samo?
+— Panie, do matki to te słoiki jadą puste.",Na słowie „puste” ojciec stuka obrączką w najbliższy słoik.,94,5,0
+P045,Auto rodzinne,C,Powrót od mamy,Z kuchennego okna na parterze prosto do otwartego bagażnika starej astry biegnie rynna pełna słoików z ogórkami. Obok zwisa sznurek.,"— Rynna z kuchni prosto do bagażnika. Już mama nie musi z tymi słoikami po schodach latać.
+— A ten sznurek?
+— Jak już pełno, to pan ciągnie. U mamy w kuchni dzwoni.
+— I mama przestaje?
+— Nie, wtedy ojciec schodzi złożyć siedzenia.",Na słowo „dzwoni” fachowiec pociąga za sznurek. W kuchni słychać rowerowy dzwonek.,3,50,4
+P046,Auto rodzinne,B,Pakowanie na weekend,Na podwórku stary Passat z otwartymi drzwiami. Ogromny pluszowy miś zajmuje całą tylną kanapę. Oba foteliki stoją na trawie.,"— To ten miś jedzie z wami?
+— No. Obiecaliśmy dzieciakom, że każde może zabrać jedną zabawkę. To jest młodego.
+— A mała co bierze?
+— Słyszy pan, jak dziadek klnie? Trampolinę rozkręca.","Po pytaniu o małą zza chałupy dobiega przeciągłe „A, kurwa mać!”",70,16,0
+P047,Auto rodzinne,B,Wzmocnione sprężyny,W otwartym bagażniku starej Astry kombi równiutki mur pustych litrowych słoików aż po dach. Ojciec trzyma dwa dziecięce plecaczki.,"– To pan chciał te wzmocnione sprężyny na tył?
+– No.
+– Ale przecież te słoiki są puste.
+– Panie, my z dzieciakami do babci jedziemy. Puste to one są w tę stronę.",Na „w tę stronę” ojciec pokazuje plecaczkiem na bramę.,87,10,0
+P048,Auto rodzinne,C,Gdzie dać walizki?,Na podwórku otwarty bagażnik starej Astry po dach wypchany kolorowymi pudełkami lodów familijnych. Na ziemi walizki i dziecięcy rowerek.,"— Panie, ja panu ten boks na dach założę, ale do Gdańska to się panu te lody rozpuszczą.
+— Młody też myślał, że to lody. U babci ze trzydzieści pudełek otworzył. Dwa razy trafił na bigos. Reszta koperek.",Na słowie „koperek” klient zdejmuje wieczko z pudełka pełnego posiekanego koperku.,97,2,0
+P049,Mechanik,C,Lewy przód,Przed garażem przednie koło starej Astry w grubym białym gipsie jak złamana noga. Na gipsie setka kolorowych podpisów.,"– Panie Mietku, a kto panu ten cały gips tak popisał?
+– A każdy, co w tę samą dziurę wjechał, to się podpisał.
+– Jezus Maria, od kiedy pan te podpisy zbiera?
+– Odkąd żeś pan po lewarek poszedł.",Na słowie „lewarek” w kadr wsuwa się kolejna ręka z flamastrem.,4,50,4
+P050,Mechanik,A,Coroczny serwis Astry,Na podwórku stara Astra z otwartą maską. Nad silnikiem na stojaku wielka kroplówka z bursztynowym płynem. Wężyk znika za silnikiem.,"— Dobra, panie Mietku, to co, jak co roku, olej i filtr?
+— Sam filtr. Olej to ona se już sama wymienia.",Na „sama” Mietek pstryka palcem w kroplówkę.,82,13,0
+P051,Mechanik,B,Wyje na piątce,Na podwórku w starej Corsie siedzi pasażer w galowym mundurze orkiestry. Z otwartego okna sterczy kielich wielkiej złotej tuby.,"— Żeby pan tej skrzyni nie słyszał, mamy dwie opcje. Regeneracja, trzy i pół tysiąca.
+— A ten pan?
+— Pan Heniek dychę w obie strony. On też na szóstą do mleczarni.",Na „mleczarni” Heniek krótko trąbi basem.,66,17,0
+P052,Mechanik,B,Stuki w zawieszeniu,Przy otwartych drzwiach starej Astry na podwórku stoi brodaty mechanik w sukni ślubnej. Spod tiulu wystają uwalone smarem buciory.,"— Panie Mietku, miał pan znaleźć, co mi stuka. Po cholerę panu welon?
+— Który raz pan z tym przyjeżdżasz?
+— Czwarty.
+— I co, jak tylko wsiądę?
+— Przestaje.
+— No. Może mnie skurwiel nie pozna.",Na „może” mechanik opuszcza welon na twarz.,1,53,5
+P053,Mechanik,A,Trochę bierze,Pod jabłonką stara Astra z otwartą maską. Na stojaku wielka kroplówka z bursztynowym płynem i napisem „10W-40”. Luźny wężyk znika za błotnikiem.,"— Pan mu ten olej tak po kropelce puszcza?
+— Na wolnych tak.
+— A jak pan wyprzedza?
+— To żona ściska worek.",Z boku kadru wchodzą dwie ręce i ściskają worek.,6,49,3
+P054,W bagażniku,C,Gdzie jest zapas?,Na podwórku siwy wąsacz podtrzymuje oburącz lawinę kolorowych plastikowych pudełek po lodach. Bagażnik starego kombi wypchany po sam dach.,"— Panie, jak ja się tu do zapasu dokopię? Po co panu tyle pudełek?
+— Na wesele jadę.
+— Ile pan tego ciasta chce nabrać?
+— Ja je oddaję. Pierwszy raz od mojej komunii wszystkie ciotki będą w jednym miejscu.",Wąsacz obraca do kamery wieczko z napisem „Ciocia Krysia” zrobionym grubym markerem.,83,13,0
+P055,W bagażniku,B,Hak do Matiza,"Na podwórku otwarty bagażnik zielonego Matiza. Od progu po dach ciasno ułożone puste litrowe słoiki, wszystkie denkami do kamery.","— Panie, a po co panu hak do Matiza?
+— W sobotę wiozę matce słoiki.
+— No ale przecież panu tu wszystkie weszły.
+— A bo ja przyczepę biorę na powrót.",Na „na powrót” klient klepie dłonią po dachu i cały bagażnik dzwoni.,62,21,0
+P056,W bagażniku,C,Gdzie tu jest zapas?,"Na podwórku otwarty bagażnik starej Astry kombi. Od progu po sam dach ściana pustych słoików, wszystkie denkami do kamery.","— Panie, ja się muszę do koła dostać. Po cholerę pan wozi sto pustych słoików?
+— To od mamy.
+— No to jej pan oddaj.
+— Ja jej na Wielkanoc oddałem cztery po chrzanie. Żona z małym wracali PKS-em.","Klient dwoma palcami pokazuje, jak malutkie były te słoiczki.",92,6,0
+P057,W bagażniku,A,Woda w bagażniku,"Stara Astra pod płotem, klapa otwarta. We wnęce po zapasie płytka miska z wodą, rzęsą i wielkim gumowym karpiem.","– Od kiedy panu cieknie do bagażnika?
+– Od wczoraj.
+– Panie, ja trzydzieści lat na ryby jeżdżę. Ten karp ma ze cztery lata.",Mechanik przykłada do karpia rozłożoną metrówkę.,67,17,0
+P058,W bagażniku,A,Wymiana żarówki,Z otwartego bagażnika starej Astry aż po ziemię wylewają się kolorowe torby wielorazowe z dyskontów. Na pierwszym planie rękawiczka z żarówką.,"– Pan handluje tymi torbami?
+– Wie pan, jak przy kasie człowiek mówi „Kurwa, przecież mam w samochodzie”?
+– No.
+– No to ja mam.",Na ostatnie „mam” klient otwiera tylne boczne drzwi. Wypada druga lawina toreb.,84,11,0
+P059,Wakacje,C,Patent na kemping,Pasiasty parawan plażowy otacza sam przód starego poloneza. Spod uniesionej maski wygląda facet w słomkowym kapeluszu z bańką niebieskiego płynu.,"— Panie, a po co ten parawan?
+— Bo ja chcę w spokoju płynu do spryskiwaczy dolać. Wczoraj na kempingu ledwo maskę podniosłem, już mi się trzech fachowców zleciało.
+— I co mówią?
+— Że turbina do wymiany.
+— Panie, tu przecież nie ma turbiny.
+— O, czwarty.",Facet zasłania obiektyw ostatnim kawałkiem parawanu.,18,41,1
+P060,Wakacje,B,Powrót znad Bałtyku,Przy otwartych tylnych drzwiach starego kombi wydma po klamkę. Z piachu sterczą dziecięcy fotelik i rura odkurzacza. Mechanik podaje klientowi dwa banknoty.,"— Panie, to ja miałem panu stówę dać za odkurzanie.
+— No.
+— To czemu pan mi daje dwieście?
+— Bo piach spod fotelików poszedł za trzysta. Sąsiad wziął pod kostkę.",Na „pod kostkę” sąsiad rusza z pełną taczką piachu.,51,30,0
+P061,Wakacje,A,Pierwszy dzień urlopu,Na klepisku pod blokiem stary Passat otoczony po szyby pasiastym parawanem plażowym. Facet w kąpielówkach trzyma ostatni palik.,"— Panie, do Mielna jeszcze czterysta kilometrów, a pan już parawan rozkłada?
+— A gdzie ja, kurwa, zaparkuję, jak wrócę?",Na „wrócę” dobija palik gumowym młotkiem.,13,41,3
+P062,Wakacje,C,Wczasy nad Bałtykiem,Na podwórku między blokami stary Passat z kufrem na dachu. Kolorowy plażowy parawan ciasno otacza całe auto aż po lusterka.,"– Ty, Staszek, co ty ten parawan tak dookoła auta suszysz? Już po wczasach?
+– Ja dopiero jutro jadę do Łeby.
+– To zwiń, bo zapomnisz.
+– On tu zostaje. W zeszłym roku wróciłem w lipcu, a zaparkowałem w listopadzie.",Staszek zaciąga ostatni kawałek parawanu za tylnym zderzakiem.,56,25,0
+P063,Wakacje,A,Powrót z Łeby,Pod gruszą stoi stara Astra kombi. Z otwartego bagażnika aż na podwórko ciągnie się wydma jasnego piachu. Na szczycie różowy sandałek.,"— Panie, pan tym kombi całą kolonię z plaży zwoził?
+— Tylko córkę. I to jest dopiero z lewego sandałka.",Ojciec ostrożnie unosi nad wydmą drugi różowy sandałek.,41,34,0
+P064,Parkowanie,B,Spór o miedzę,Biały płot ze styropianowych sztachet ciągnie się od stodoły przez obie otwarte przednie szyby starego opla aż po grządki.,"– Sąsiad chciał mieć płot na granicy do obiadu. Mówię, że auto stoi. A on, że go to gówno obchodzi.
+– A jak pan teraz wyjedzie?
+– Teraz to mnie gówno obchodzi. To jego opel.",Na słowie „opel” majster klepie dłonią dach.,49,30,0
+P065,Parkowanie,C,Garaż po ojcu,"Maluch pod rynną. Brama garażu otwarta, wjazd do połowy wysokości zamurowany pustakami. Na parapecie łokcie pana Staszka.","– A ten maluch co tak pod rynną stoi? Przecież pan się sześć lat z bratem sądził o ten garaż.
+– No i wygrałem.
+– Ile panu przyznali?
+– Połowę.
+– No to czemu pan nie wjeżdża?
+– Bo mnie, kurwa, przyznali górną.",Staszek przerzuca przez parapet drabinkę sznurową.,76,15,0
+P066,Parkowanie,B,Granica działki,Białe sztachety ciągną się przez otwarte przednie okna bordowego passata. Przód po stronie stodoły. O płot opiera się sąsiad w gumofilcach.,"– Dzień dobry, ja z warsztatu. To pan ten płot stawiał?
+– A co, znowu mu nie pasuje? Mówiłem mu, od płotu do stodoły wszystko, kurwa, moje!
+– No to ma pan silnik do wymiany.",Mechanik zza kamery podsuwa sąsiadowi wycenę przez szparę między sztachetami.,79,15,0
+P067,Parkowanie,B,Spór o parking,Stare punto na podwórku. Płot ze sztachet wchodzi przez otwarte okno kierowcy i wychodzi oknem pasażera.,"— Sąsiad ściągnął geodetę, bo mu podobno na działce parkuję.
+— No i co wyszło?
+— Że ja od wtorku stoję u niego. A on od trzydziestu lat sra u mnie.",Na ostatnich słowach kamera jedzie wzdłuż płotu do drewnianego wychodka z serduszkiem.,12,42,1
+P068,Parkowanie,A,Spór o miedzę,Widok z tylnej kanapy starego kombi. Biały płot ze sztachet rozdziela przednie fotele. Przy lewarku mała furtka na haczyk.,"— Panie, płot przez środek auta?
+— No, tak geodeta wymierzył.
+— A ta furtka po co?
+— Bo wsteczny to już mam u sąsiada.",Na zgaszonym silniku kierowca popycha lewarkiem furtkę w stronę fotela pasażera.,7,48,2
+P069,Myjnia,B,Pranie dywaników,Na podwórku z obu przednich drzwi starej Astry zwisa aż do ziemi jeden wielki czerwony pers z frędzlami.,"– Panie, za pranie takiego persa z dużego pokoju to dwie stówy.
+– Jak dwie stówy? Na płocie pisze dycha za dywanik!
+– Ale samochodowy.
+– A po cholerę bym w dużym pokoju dziurę na ręczny wycinał?",Klient z terkotem zaciąga ręczny wystający przez dziurę w persie.,42,34,0
+P070,Myjnia,C,Stały klient myjni,Na podwórku myjni fachowiec wałkiem malarskim nakłada grube pasy błota na lśniące żółte seicento. Pół auta już brązowe.,"– Tak starczy?
+– Jeszcze pan po szybach przejedź.
+– Panie, dwadzieścia lat mam myjnię, a pierwszy raz w życiu auto błotem maluję.
+– Jutro wreszcie telewizja przyjeżdża nakręcić tę naszą drogę. A tu, kurwa, trzeci tydzień nie pada.",Na „nie pada” wałek z mokrym mlaśnięciem wjeżdża na boczną szybę.,81,14,0
+P071,Myjnia,B,Pamiątka z myjni,Na ubłoconej masce starej czerwonej Astry klient trzyma złotą ramkę do zdjęć. Tylko w ramce widać lśniący lakier.,"– A ta złota ramka na masce to po co?
+– Na pamiątkę z bezdotyku.
+– To tyle pan za piątkę umył?
+– Za drugą. Za pierwszą żem wąż z lusterka odplątywał.",Na „za pierwszą” klient pokazuje kciukiem za siebie na upaprane lusterko.,64,18,0
+P072,Myjnia,B,Myjnia ręczna,Na podwórku stara Astra. Na ubłoconej klapie wielkie „UMYJ MNIE” palcem. Klient podaje do kamery wałek malarski ociekający błotem.,"– Za piątaka to ja panu cały tył spłuczę.
+– Dam dychę, jak mi pan to zamaluje błotem.
+– A po co?
+– Bo mi, kurwa, gówniarz spod Biedronki nie będzie rozkazywał.",Na „rozkazywał” fachowiec jednym pociągnięciem wałka zamazuje „UMYJ”.,71,16,0
+P073,Myjnia,B,Mycie z poprawką,Na podwórku lśni czerwony Opel. Wałek malarski nakłada gruby pas brązowego błota na długą białą rysę przez oboje drzwi.,"— Stówę pan dał za mycie i teraz mam te drzwi z powrotem ujebać błotem?
+— Tylko po tej rysie. Zaraz szwagier pożycza auto.
+— A jak odda?
+— To mu pokażę, co narobił.",Na „co narobił” klient kciukiem odsłania kawałek rysy.,86,10,0
+P074,Auto firmowe,B,Jutro zwrot leasingu,"Na podwórku biała firmowa furgonetka po gradzie. Cała maska w dwuzłotówkach, na każdej wgniotce leży jedna.","— Panie, po co te drobne na masce?
+— Jutro oddaję auto po leasingu. Jak się wgniotka mieści pod dwuzłotówką, to nie liczą.
+— I jak?
+— Rozmieni mi pan jeszcze trzy stówy? Bo dach został.",Klient podsuwa pod obiektyw trzy rozłożone w wachlarz stuzłotówki.,72,16,0
+P075,Auto firmowe,B,Szkoda całkowita,Na żwirze obok zgnitego Passata nowiutka czerwona taczka z tablicą „ZASTĘPCZY”. Klient w kufajce trzyma ją za rączki.,"– Panie, ja miałem dostać samochód zastępczy tej samej klasy co mój Passat!
+– Tej samej wartości. Na ile panu wycenili Passata?
+– Na cztery stówy.
+– A, to przepraszam. To ja panu muszę jeszcze koło odkręcić.",Zza kamery wchodzi ręka z grzechotką. Krótkie terkotanie przy jedynym kole taczki.,5,50,3
+P076,Auto firmowe,B,Zwrot leasingu,Pod stodołą biała służbowa skoda. Cieniutka czarna taśma udaje jedną cholernie krętą rysę przez oba błotniki i dwoje drzwi.,"— Mówił pan, że przy zwrocie cztery stówy za każdą rysę?
+— No.
+— A ile pan wczoraj naliczył?
+— Dwadzieścia osiem. Jezus Maria, co pan z tym autem zrobił?
+— Połączyłem.",Klient z kamienną twarzą pokazuje jeden palec wskazujący.,58,25,0
+P077,Auto firmowe,C,Służbowy po roku,"Pod stodołą biały dostawczak. Każda wgniotka w czerwonym kółku, wielkie podpisy JUREK, ZBYCHU, ADAM. Całe drzwi wgniecione, bez podpisu.","– Co wyście tu, kurwa, autografy zbierali?
+– Szef kazał. Każdy się pod swoją wgniotką podpisuje, później mu z wypłaty ściąga.
+– A tu pół boku w środku i nic?
+– To jest normalne zużycie.
+– Normalne?!
+– Szef cofał.",Kierowca dwa razy klepie dłonią wgniecione drzwi.,61,23,0
+P078,Auto firmowe,B,Jutro zwrot leasingu,Pod stodołą chłop w roboczych ogrodniczkach przymierza drewnianą pięciozłotówkę wielkości koła do wgnioty w drzwiach białego dostawczaka.,"— Panie, co pan mierzy?
+— W leasingu mi powiedzieli, że jak pięciozłotówką przykryję, to za wgniotkę nie płacę.
+— A kto panu taką piątkę wystrugał?
+— Ten sam, co mi tu cofnął.",Dwa razy puka knykciami w drewnianą piątkę.,68,17,0
+P079,Garażowe patenty,C,Szwagier poprawił fabrykę,Na drzwiach starego Golfa w miejscu korbki żeliwna maszynka do mięsa. Mielone zwisa do emaliowanej miski. Przez otwarte okno zacina deszcz.,"– Fabrycznie to tu była zwykła korbka od szyby.
+– No, szwagier mi jeszcze maszynkę do mięsa podpiął.
+– To ja panu domknę, bo już na fotel leci.
+– Nie kręć pan, bo mi mielone z miski wciąga!",Przy obrocie korbki pomocnik wciąga różową włóczkę z miski do atrapy maszynki.,75,16,0
+P080,Garażowe patenty,C,Pakiet rodzinny,Na podwórku stara astra. Przy tylnej klamce wielki domofon z bloku. Za szybą kierowca z kremową słuchawką na sprężynce.,"— Panie, fabryczny centralny działa, sprawdzałem. Po co panu ten domofon?
+— Szwagier mi założył. Ja codziennie młodego spod szkoły odbieram. Niech pan zadzwoni, pokażę panu, jak to działa.
+— Tato, otwórz!
+— Czapkę gdzie masz?
+— W plecaku.
+— No to zasuwaj po plecak.",Na ostatnim słowie kierowca z trzaskiem wciska kołek blokady drzwi.,100,0,0
+P081,Garażowe patenty,B,Szwagier poprawił fabrykę,"Podwórko, stary polonez z uniesioną klapą. W poprzek tylnej szyby wiszą na klamerkach trzy pary olbrzymich białych gaci.","— Mówiłem szwagrowi, podkręć mi trochę to grzanie tylnej szyby, żebym se mógł gacie podsuszyć.
+— No i podkręcił.
+— Panie, ja je chciałem podsuszyć, a nie, kurwa, ugrillować.",Właściciel odwraca do kamery białe slipy w równiutkie brązowe prążki od ogrzewania szyby.,90,7,0
+P082,Garażowe patenty,A,Fabryczne grzanie,Na tylnej szybie starej Astry wielkie czerwone gacie w serduszka i żółty ręcznik. Przyssawki trzymają pranie płasko na paskach ogrzewania.,"– Szwagier, po to masz grzaną szybę, żebyś widział, co się z tyłu dzieje.
+– No i widzę. Gacie suche, ręcznik jeszcze z dziesięć kilometrów.","Szwagier rozciera róg ręcznika w palcach, zanim poda odległość.",50,30,0
+P083,Garażowe patenty,C,Porządek w bagażniku,Na trawie stare kombi z otwartą klapą. Cały bagażnik wypełnia kuchenna szafka. W wysuniętej szufladzie rządki łyżek i widelców.,"– Panie, te szuflady to fabryka?
+– Nie, szwagier mi przełożył z kuchni. Tu żeby cokolwiek znaleźć, to trzeba było cały bagażnik na trawę wywalić.
+– No to daj pan lewarek.
+– Hanka! Przynieś panu z kuchni! Tam, gdzie były sztućce!","Na „sztućce” właściciel z trzaskiem wsuwa szufladę, aż zadzwonią widelce.",89,8,0
+P084,Relacje,B,Reklamacja tłumika,Stary Passat przed blaszakiem. Chłop w pasiastej piżamie i kapciach trzyma pod pachą ogromny kuchenny zegar.,"— Pan mi założy z powrotem stary tłumik do tego passata.
+— A pan jest właścicielem?
+— Sąsiadem.
+— A co, dalej pana rano budzi?
+— No właśnie, kurwa, nie. Ja miałem na szóstą.",Sąsiad podsuwa do kamery tarczę zegara. Jest za dziesięć dziewiąta.,48,32,0
+P085,Relacje,B,Druga opinia,Przy otwartej masce starego golfa sąsiad w podkoszulku trzyma przed sobą metr drewnianego płotu. Broda między sztachetami.,"– To ten sąsiad od razu wiedział, co panu stuka?
+– Ten.
+– A po jaką cholerę żeście mi tu jeszcze płot przywieźli?
+– Bo jak otworzyłem furtkę, to już nie wiedział.",Sąsiad powoli chowa głowę za sztachety.,39,35,0
+P086,Relacje,C,Taryfa sąsiedzka,"Przed warsztatem stoi maluch z żółtym napisem TAXI na dachu. Każda litera wielkości drzwi. Władek za kierownicą, szyba opuszczona.","— Ty, Władek, tyś z malucha taksówkę zrobił?
+— A, sąsiada do roboty wożę.
+— I co, za te dwa kilometry będziesz chłopa kasował?
+— Za drogę nic nie biorę. Licznik włączam, jak mi pisze „już schodzę”. Jak wsiądzie, wyłączam.",Na „wyłączam” Władek pstryka przełącznikiem i wielki napis TAXI gaśnie.,14,41,3
+P087,Relacje,B,Wycena sprzęgła,Pod warsztatem stary Opel z otwartą maską. Między zderzakiem a sąsiadem w podkoszulku stoi metr drewnianego płotu. Dalej z obu stron pusto.,"– Tysiąc za wymianę sprzęgła? Sąsiad mówi, że za dwie stówy mi to zrobi.
+– I żeś go pan z płotem przywiózł?
+– Bo jak przeszedł na moją stronę, to się przestał znać.",Sąsiad powoli znika za sztachetami.,44,33,0
+P088,Relacje,C,Na zimnym tłucze,Na podwórku pod blokiem właściciel starego passata obiema rękami dusi zamkniętą maskę wielką puchową pierzyną w różowe kwiaty.,"– Zdejmij pan tę pierzynę. Mówił pan, że na zimnym coś z góry napierdala?
+– No, codziennie o piątej, jak odpalam przed robotą.
+– A po ilu minutach cichnie?
+– To zależy, jak szybko go żona z balkonu wciągnie.",Na słowie „wciągnie” słychać z góry trzask drzwi balkonowych.,98,2,0
+P089,Relacje,B,Druga opinia,"Na środku podwórka, tuż przed otwartą maską starego diesla, stoi jedno przęsło płotu. Sąsiad w podkoszulku wisi łokciami na sztachetach.","— Panie, ja prosiłem, żeby pan przywiózł sąsiada, co po dźwięku poznał, że to dwumasa. Ale po cholerę ten płot?
+— Bez płotu to on mówi, że trzeba jechać do mechanika.",Sąsiad zdejmuje łokcie ze sztachet i bezradnie rozkłada ręce.,52,30,0
+P090,Wolny temat,C,Mycie z płukaniem,Na podwórku z relingów starego kombi zwisają rzędy gaci. Różowe majtasy w grochy zasłaniają pół przedniej szyby. W kadrze końcówka szlaucha.,"– Pan zdejmie te gacie, bo ja panu zaraz całe pranie zmoczę.
+– Pan właśnie po gaciach lej.
+– Po gaciach?
+– Żona powiedziała, że jak tylko pranie wyschnie, to jedziemy do Ikei.
+– A długo mam lać?
+– Do zamknięcia.",Na „do zamknięcia” strumień wody trafia prosto w różowe majtasy.,63,21,0
+P091,Wolny temat,C,Auto na jutro,Pod stodołą zardzewiałe kombi bez grilla i reflektorów. Na dachu dwie złote obrączki wielkości opon. Klient rozkłada na masce biały tiul.,"– A co ty mi tu za wesele robisz?
+– Pamiętasz, jak ci go na sprzęgło wstawiłem, toś mnie na porodówkę podwiózł?
+– No, córa ci się urodziła.
+– Jutro ją wiozę do ślubu.
+– I ty mi, kurwa, dzień wcześniej mówisz?!","Na „dzień wcześniej” mechanik wyrzuca w kadr brudną dłoń, wnętrzem do góry.",16,41,2
+P092,Wolny temat,B,Po wizycie rzeczoznawcy,Na podwórku stary sedan z wgniecionym błotnikiem. Na masce ogromny wieniec pogrzebowy z szarfą „OD RODZINY”. Przy reflektorze kuca właściciel w czarnym garniturze.,"– Panie Jurku, zdejmij pan ten wieniec. Szkoda całkowita nie znaczy, że go trzeba chować.
+– A ile mi pan mówił, że z OC dostanę?
+– Dziewięćset.
+– A pogrzebowego siedem tysięcy.",Właściciel białą chusteczką ociera łzę spod reflektora.,29,37,0
+P093,Wolny temat,C,Okrągły przebieg,Przez otwarte drzwi pasażera widać chłopa w urodzinowej czapeczce za kierownicą starego kombi. Na kolanach ma tort z wielkim napisem „200 000 km”.,"— Ty, a poprzedniego właściciela żeś zaprosił?
+— No, wczoraj dzwoniłem. Mówię, panie Staszku, jutro nam dwieście tysięcy stuknie, wpadnij pan na tort.
+— I co, przyjedzie?
+— Mówił tylko, żebym świeczek nie kupował, bo jego jeszcze są w schowku.",Otwiera schowek. Na wycieraczkę wypada nadtopiona dwójka i pięć zer.,11,43,1
+P094,Wolny temat,B,Blacharka po sezonie,Na podwórku stare kombi. Drzwi kierowcy szczelnie oblepione kolorowymi magnesami z wakacji. Tuż nad progiem Kołobrzeg wielkości talerza.,"— Panie, do malowania to ja te magnesy muszę wszystkie pościągać.
+— Ściągaj pan. Tylko na noc ten duży z Kołobrzegu przyłóż z powrotem.
+— A po co?
+— Bo mi tamtędy kury włażą.","Na „włażą” ze środka auta słychać pojedyncze, głośne gdaknięcie.",35,36,0
+P095,Wolny temat,B,Pomiar przyspieszenia,Na podwórku w starym gracie za kierownicą siedzi klient. Pół szyby zasłania wielki kalendarz ścienny. Czerwone niedziele pokreślone czarnym markerem.,"– Miał mi pan zmierzyć, w ile on pójdzie od zera do setki.
+– No i mierzę.
+– Kalendarzem, kurwa?!
+– A czym?
+– A niedziele czemu pan wykreśla?
+– W niedzielę chłopaki nie pchają.",Ręka zza kamery skreśla markerem ostatnią niedzielę miesiąca.,21,40,1
+P096,Eksperyment,B,Odbiór od blacharza,Na masce zardzewiałego opla złota urna z czarną kokardą i dwa czerwone znicze LED. Klient w dresie trzyma czapkę przy sercu.,"– Pan chciał, żeby mu po wymianie oddać stare części?
+– No tak, ale co jest w tej urnie?
+– Oba progi.
+– A podłoga?
+– Podłogę to pan po drodze rozsypał.",Na ostatnim zdaniu mechanik zza kamery kładzie klientowi dłoń w brudnej rękawicy na ramieniu.,17,41,2
+P097,Eksperyment,C,Ksiądz kupuje passata,Na podwórku handlarz klęczy na gumowym dywaniku przy starym passacie. W oknie kierowcy drewniana kratka konfesjonału i fioletowa stuła.,"– Kiedy ty ostatnio byłeś u spowiedzi, Mirku?
+– No, ze trzy lata temu, proszę księdza.
+– A ten passat to ile ma przejechane?
+– Równiutko sto osiemdziesiąt tysięcy kilometrów.
+– Mirek, ja cię proszę…
+– Od ostatniej spowiedzi, proszę księdza.",Przy „od ostatniej spowiedzi” handlarz bije się w pierś.,2,51,4
+P098,Eksperyment,C,Jubileusz Passata,Na masce starego Passata pod stodołą tort z wielkimi świeczkami „200 000”. Właściciel w papierowej czapeczce nabiera powietrza.,"– Tydzień temu żeś go kupił i już dwieście tysięcy?
+– No, dziewięciu kilometrów brakowało.
+– To dmuchaj, bo ci wosk na tort leci.
+– Czekaj, sąsiad po zdjęcia poszedł.
+– Jakie zdjęcia?
+– Z tej samej imprezy. Z dwa tysiące piętnastego.",Sąsiad podsuwa pod obiektyw odbitkę tego samego Passata z identycznym tortem i datą 2015.,30,37,0
+P099,Eksperyment,C,Coroczny przegląd,"Przed warsztatem facet klęczy przy drzwiach starego passata. W oknie kierowcy drewniana kratka konfesjonału, z niej zwisa fioletowa stuła.","– Od ostatniego przeglądu minął rok.
+– No i co pan ma na sumieniu?
+– Dzisiaj na zwężce, jak tu jechałem, jednego nie wpuściłem na suwak.
+– Białą skodę?
+– No.
+– Z drabiną na dachu?
+– No.
+– To teraz ja pana nie puszczę.",Na ostatnim słowie dwa szybkie stuknięcia w kratkę od środka.,27,38,0
+P100,Eksperyment,C,Termin odbioru,"Pod blaszakiem stary passat. Na masce wieniec z czarną szarfą, pod reflektorami żółte chryzantemy, przed zderzakiem dwa rzędy świecących zniczy LED.","— Panie Mirku, co pan mi tu za cmentarz pod warsztatem robi?
+— W grudniu mi pan powiedział, że na święta będzie do odbioru. Z opłatkiem już byłem, z koszyczkiem byłem. To se myślę, może, kurwa, o te chodziło.",Na „te” klient stawia jeszcze jeden świecący znicz na masce.,45,32,1
